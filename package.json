@@ -1,0 +1,31 @@
+{
+  "name": "test-juuno-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./player": {
+      "import": "./dist/player/index.js"
+    },
+    "./config": {
+      "import": "./dist/config/index.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:watch": "vite build --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@juuno-sdk/app-sdk": "^1.0.1",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
