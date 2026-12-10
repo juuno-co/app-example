@@ -1,31 +1,27 @@
 {
-  "name": "test-juuno-sdk",
+  "name": "juuno-app-example",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
-  "exports": {
-    "./player": {
-      "import": "./dist/player/index.js"
-    },
-    "./config": {
-      "import": "./dist/config/index.js"
-    }
-  },
   "scripts": {
-    "dev": "vite",
+    "dev": "juuno-sim",
     "build": "vite build",
-    "build:watch": "vite build --watch"
+    "type-check": "vue-tsc --noEmit",
+    "generate:settings": "juuno-generate-settings-type",
+    "verify": "juuno-cli verify"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "@juuno-sdk/app-sdk": "^1.0.1",
-    "vue": "^3.5.22"
+    "@juuno-sdk/app": "^6.1.0",
+    "@juuno-sdk/ui": "^6.1.0",
+    "@juuno-sdk/vue": "^6.0.0",
+    "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.1",
-    "typescript": "^5.9.3",
-    "vite": "^7.1.12"
+    "@juuno-sdk/cli": "^4.7.2",
+    "@juuno-sdk/simulator": "^3.1.0",
+    "@juuno-sdk/vite-plugin": "^2.2.0",
+    "typescript": "^5.8.0",
+    "vite": "^8.0.0",
+    "vue-tsc": "^3.0.0"
   }
 }

@@ -1,0 +1,43 @@
+{
+  "id": "example-app",
+  "name": "Example App",
+  "description": "Reference Juuno App SDK v6 digital signage app.",
+  "version": "1.0.0",
+  "sdk_version": "6.0",
+  "icon": "icon.svg",
+  "settings": {
+    "headline": {
+      "type": "string",
+      "default": "Welcome to Juuno",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Built on App SDK v6",
+      "required": true
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#2563eb",
+      "required": true
+    }
+  },
+  "overlay": {
+    "settings": {
+      "label": {
+        "type": "string",
+        "default": "LIVE",
+        "required": true
+      },
+      "opacity": {
+        "type": "integer",
+        "default": 90,
+        "required": true
+      }
+    },
+    "fit": true,
+    "box": {
+      "lockAspectRatio": false
+    }
+  }
+}
