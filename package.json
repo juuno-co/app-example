@@ -17,10 +17,10 @@
     "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@juuno-sdk/cli": "^4.7.2",
+    "@juuno-sdk/cli": "^5.4.1",
     "@juuno-sdk/simulator": "^3.1.0",
     "@juuno-sdk/vite-plugin": "^2.2.0",
-    "typescript": "^5.8.0",
+    "typescript": "^6.0.3",
     "vite": "^8.0.0",
     "vue-tsc": "^3.0.0"
   }
