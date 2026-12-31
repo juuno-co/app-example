@@ -11,7 +11,7 @@ Reference example of an external digital signage app built on **Juuno App SDK v6
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run dev          # Opens juuno-sim at http://localhost:5004
 npm run type-check   # Strict TypeScript check
 npm run build        # Builds dist/ and dist/manifest.json
